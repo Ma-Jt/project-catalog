@@ -2,11 +2,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（1.6 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（1.7 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 21 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 22 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -23,6 +23,7 @@
 | [凌霄 · 云海试飞](https://github.com/Ma-Jt/frostwing) | [在线体验](https://ma-jt.github.io/frostwing/) | [Frostwing.html](https://github.com/Ma-Jt/frostwing/releases/latest/download/Frostwing.html) |
 | [星际突袭 · Star Raid](https://github.com/Ma-Jt/star-raid) | [在线体验](https://ma-jt.github.io/star-raid/) | [Star-Raid.html](https://github.com/Ma-Jt/star-raid/releases/latest/download/Star-Raid.html) |
 | [星穹防线](https://github.com/Ma-Jt/skyward-defense) | [在线体验](https://ma-jt.github.io/skyward-defense/) | [Skyward-Defense.html](https://github.com/Ma-Jt/skyward-defense/releases/latest/download/Skyward-Defense.html) |
+| [天穹防线 · Sky Vanguard](https://github.com/Ma-Jt/sky-vanguard) | [在线体验](https://ma-jt.github.io/sky-vanguard/) | [Sky-Vanguard.html](https://github.com/Ma-Jt/sky-vanguard/releases/latest/download/Sky-Vanguard.html) |
 
 ## 建筑与微景观
 
