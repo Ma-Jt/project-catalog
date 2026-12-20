@@ -1,4 +1,4 @@
-name: Publish v1.2.0
+name: Publish v1.3.0
 on:
   push:
     branches: [main]
@@ -12,31 +12,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Verify the finished file and publish v1.2.0 release
+      - name: Verify the finished file and publish v1.3.0 release
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          if gh release view v1.2.0 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo 'v1.2.0 already exists. Leaving it intact.'
+          if gh release view v1.3.0 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'v1.3.0 already exists. Leaving it intact.'
             exit 0
           fi
           curl --fail --silent --show-error --retry 3 -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/docs/index.html?ref=$GITHUB_SHA" > 'Project-Catalog.html'
-          echo 'e9c798da4e6414a1e14d830b28c17ec377ec44764c444212e3b5f62d62693aeb  Project-Catalog.html' | sha256sum --check
+          echo '7d6670d9a3462ac43efc5fee817a3d710d8437cea7dbe2635490ce4fae5802c7  Project-Catalog.html' | sha256sum --check
           cat > notes.md <<'NOTES'
-          **[Project-Catalog.html](https://github.com/Ma-Jt/project-catalog/releases/download/v1.2.0/Project-Catalog.html)**（1.8 MiB）
+          **[Project-Catalog.html](https://github.com/Ma-Jt/project-catalog/releases/download/v1.3.0/Project-Catalog.html)**（1.8 MiB）
 
           下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
-          在同一页浏览 23 个公开项目，可按类别、名称和关键词筛选。新增「建筑与微景观」分类第 14 项《雨夜便利店街角 · 星夜マート》。
+          在同一页浏览 24 个公开项目，可按类别、名称和关键词筛选。新增「建筑与微景观」分类第 15 项《深渊九号 · 深海基地与施工平台》。
 
           [在线浏览](https://ma-jt.github.io/project-catalog/)　·　[图文介绍](https://github.com/Ma-Jt/project-catalog#readme)
 
           <details><summary>SHA-256</summary>
 
-          `e9c798da4e6414a1e14d830b28c17ec377ec44764c444212e3b5f62d62693aeb`
+          `7d6670d9a3462ac43efc5fee817a3d710d8437cea7dbe2635490ce4fae5802c7`
 
           </details>
           NOTES
-          gh release create v1.2.0 'Project-Catalog.html' --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title '作品与研究 · 项目目录 · v1.2.0' --notes-file notes.md
+          gh release create v1.3.0 'Project-Catalog.html' --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title '作品与研究 · 项目目录 · v1.3.0' --notes-file notes.md

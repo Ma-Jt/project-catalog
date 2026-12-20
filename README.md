@@ -6,7 +6,7 @@
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 23 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 24 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -36,6 +36,7 @@
 | [溪畔林居 · 重制版](https://github.com/Ma-Jt/creekside-cottage-offline) | [在线体验](https://ma-jt.github.io/creekside-cottage-offline/) | [Creekside.html](https://github.com/Ma-Jt/creekside-cottage-offline/releases/latest/download/Creekside.html) |
 | [溪畔林居 · 初版](https://github.com/Ma-Jt/creekside-cottage-online) | [在线体验](https://ma-jt.github.io/creekside-cottage-online/) | [Creekside-Classic.html](https://github.com/Ma-Jt/creekside-cottage-online/releases/latest/download/Creekside-Classic.html) |
 | [雨夜便利店街角 · Rainy Konbini Diorama](https://github.com/Ma-Jt/rainy-konbini-diorama) | [在线体验](https://ma-jt.github.io/rainy-konbini-diorama/) | [Rainy-Konbini-Diorama.html](https://github.com/Ma-Jt/rainy-konbini-diorama/releases/latest/download/Rainy-Konbini-Diorama.html) |
+| [深渊九号 · Abyssal Station IX](https://github.com/Ma-Jt/abyssal-station) | [在线体验](https://ma-jt.github.io/abyssal-station/) | [Abyssal-Station-IX.html](https://github.com/Ma-Jt/abyssal-station/releases/latest/download/Abyssal-Station-IX.html) |
 
 ## Blender
 
