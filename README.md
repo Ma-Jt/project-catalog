@@ -2,11 +2,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（1.7 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（1.8 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 22 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 23 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -35,6 +35,7 @@
 | [瓶中沧海](https://github.com/Ma-Jt/ocean-in-a-bottle) | [在线体验](https://ma-jt.github.io/ocean-in-a-bottle/) | [Ocean-in-a-Bottle.html](https://github.com/Ma-Jt/ocean-in-a-bottle/releases/latest/download/Ocean-in-a-Bottle.html) |
 | [溪畔林居 · 重制版](https://github.com/Ma-Jt/creekside-cottage-offline) | [在线体验](https://ma-jt.github.io/creekside-cottage-offline/) | [Creekside.html](https://github.com/Ma-Jt/creekside-cottage-offline/releases/latest/download/Creekside.html) |
 | [溪畔林居 · 初版](https://github.com/Ma-Jt/creekside-cottage-online) | [在线体验](https://ma-jt.github.io/creekside-cottage-online/) | [Creekside-Classic.html](https://github.com/Ma-Jt/creekside-cottage-online/releases/latest/download/Creekside-Classic.html) |
+| [雨夜便利店街角 · Rainy Konbini Diorama](https://github.com/Ma-Jt/rainy-konbini-diorama) | [在线体验](https://ma-jt.github.io/rainy-konbini-diorama/) | [Rainy-Konbini-Diorama.html](https://github.com/Ma-Jt/rainy-konbini-diorama/releases/latest/download/Rainy-Konbini-Diorama.html) |
 
 ## Blender
 
