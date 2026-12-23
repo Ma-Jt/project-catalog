@@ -2,11 +2,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（1.9 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（2.0 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 25 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 26 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -57,3 +57,9 @@
 | [GSE174128 · 脂肪消耗](https://github.com/Ma-Jt/gse174128-adipose-mir122) | [预览](https://github.com/Ma-Jt/gse174128-adipose-mir122#readme) | [GSE174128-Adipose.pdf](https://github.com/Ma-Jt/gse174128-adipose-mir122/releases/latest/download/GSE174128-Adipose.pdf) |
 | [miR-122 · 文献检索](https://github.com/Ma-Jt/mir122-literature-evidence) | [在线阅读](https://ma-jt.github.io/mir122-literature-evidence/) | [miR122-Evidence.html](https://github.com/Ma-Jt/mir122-literature-evidence/releases/latest/download/miR122-Evidence.html) |
 | [小鼠 miR-122-5p · 检测设计](https://github.com/Ma-Jt/mmu-mir122-5p-qpcr) | [预览](https://github.com/Ma-Jt/mmu-mir122-5p-qpcr#readme) | [Mouse-miR122-Design.pdf](https://github.com/Ma-Jt/mmu-mir122-5p-qpcr/releases/latest/download/Mouse-miR122-Design.pdf) |
+
+## 数学科普
+
+| 图文介绍 | 预览 | 单文件下载 |
+| --- | --- | --- |
+| [黎曼猜想 · 素数的节奏](https://github.com/Ma-Jt/riemann-hypothesis) | [在线观看](https://ma-jt.github.io/riemann-hypothesis/) | [Riemann-Hypothesis.mp4](https://github.com/Ma-Jt/riemann-hypothesis/releases/latest/download/Riemann-Hypothesis.mp4) |
