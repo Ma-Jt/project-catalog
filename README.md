@@ -29,7 +29,7 @@
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 26 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 27 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -47,6 +47,7 @@
 | [星际突袭 · Star Raid](https://github.com/Ma-Jt/star-raid) | [在线体验](https://ma-jt.github.io/star-raid/) | [Star-Raid.html](https://github.com/Ma-Jt/star-raid/releases/latest/download/Star-Raid.html) |
 | [星穹防线](https://github.com/Ma-Jt/skyward-defense) | [在线体验](https://ma-jt.github.io/skyward-defense/) | [Skyward-Defense.html](https://github.com/Ma-Jt/skyward-defense/releases/latest/download/Skyward-Defense.html) |
 | [天穹防线 · Sky Vanguard](https://github.com/Ma-Jt/sky-vanguard) | [在线体验](https://ma-jt.github.io/sky-vanguard/) | [Sky-Vanguard.html](https://github.com/Ma-Jt/sky-vanguard/releases/latest/download/Sky-Vanguard.html) |
+| [雪线 · Snowline](https://github.com/Ma-Jt/snowline) | [在线体验](https://ma-jt.github.io/snowline/) | [Snowline.html](https://github.com/Ma-Jt/snowline/releases/latest/download/Snowline.html) |
 
 ## 建筑与微景观
 
