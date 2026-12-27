@@ -3,21 +3,23 @@
 ## 精选作品 · [潮骨 TIDEGRAVE](https://github.com/Ma-Jt/tidegrave)
 
 <p align="center">
-  <a href="https://github.com/Ma-Jt/tidegrave"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/main/media/harbor.jpg" width="100%" alt="潮骨 TIDEGRAVE · 万灯版，鲸群游过烬灯渡上空的悬海"></a>
+  <a href="https://github.com/Ma-Jt/tidegrave"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/v1.4.0/media/six/cover.jpg" width="100%" alt="潮骨 TIDEGRAVE · 六王版 1.4.0，银冠骑士与六位守钟人"></a>
 </p>
 
 <p align="center">
   <strong>一盏熄了二十七年的灯，今夜催你回家。</strong><br>
-  从烬灯渡出发，穿过七座城，迎战守钟人，找回被铜钟收走的名字。
+  披银甲，举起十字盾，穿过悬海下的七座城。六位守钟人已重铸，迷路时可开启黄色信标引导。
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.1.0/Tidegrave-v1.1.0-macOS-Apple-Silicon.zip"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/main/media/mac.png" width="48%" alt="下载 macOS 版 · Apple 芯片"></a>
-  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.1.0/Tidegrave-v1.1.0-Windows-x64.zip"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/main/media/windows.png" width="48%" alt="下载 Windows 版 · x64"></a>
+  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-macOS-Apple-Silicon.zip"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/v1.4.0/media/mac.png" width="48%" alt="下载 macOS 版 · Apple M 系列芯片 · ZIP"></a>
+  &nbsp;
+  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-Windows-x64.zip"><img src="https://raw.githubusercontent.com/Ma-Jt/tidegrave/v1.4.0/media/windows.png" width="48%" alt="下载 Windows 版 · 64 位 x64 · ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ma-Jt/tidegrave"><strong>潮骨 TIDEGRAVE · 实机演示与玩法</strong></a>　·　<a href="https://github.com/Ma-Jt/tidegrave/releases/tag/v1.1.0">万灯版 1.1.0 发行说明</a><br>
+  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-macOS-Apple-Silicon.zip"><b>Mac · Apple 芯片</b></a>　／　<a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-Windows-x64.zip"><b>Windows · x64</b></a><br>
+  <a href="https://github.com/Ma-Jt/tidegrave#six">六王图鉴</a>　·　<a href="https://github.com/Ma-Jt/tidegrave#guide">引导模式</a>　·　<a href="https://github.com/Ma-Jt/tidegrave#play">实机交锋</a>　·　<a href="https://github.com/Ma-Jt/tidegrave/releases/tag/v1.4.0">六王版 1.4.0 发行说明</a><br>
   <sub>魂类动作角色扮演　·　单人离线　·　简体中文　·　键鼠与手柄</sub>
 </p>
 
@@ -25,11 +27,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（2.3 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（2.6 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 29 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 30 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -43,6 +45,7 @@
 
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
+| [潮骨 · TIDEGRAVE 六王版](https://github.com/Ma-Jt/tidegrave) | [实机与引导](https://github.com/Ma-Jt/tidegrave#guide) | [Mac · Apple 芯片 ↓](https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-macOS-Apple-Silicon.zip) · [Windows x64 ↓](https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-Windows-x64.zip) |
 | [凌霄 · 云海试飞](https://github.com/Ma-Jt/frostwing) | [在线体验](https://ma-jt.github.io/frostwing/) | [Frostwing.html](https://github.com/Ma-Jt/frostwing/releases/latest/download/Frostwing.html) |
 | [星际突袭 · Star Raid](https://github.com/Ma-Jt/star-raid) | [在线体验](https://ma-jt.github.io/star-raid/) | [Star-Raid.html](https://github.com/Ma-Jt/star-raid/releases/latest/download/Star-Raid.html) |
 | [星穹防线](https://github.com/Ma-Jt/skyward-defense) | [在线体验](https://ma-jt.github.io/skyward-defense/) | [Skyward-Defense.html](https://github.com/Ma-Jt/skyward-defense/releases/latest/download/Skyward-Defense.html) |
