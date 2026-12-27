@@ -49,7 +49,7 @@
 | [天穹防线 · Sky Vanguard](https://github.com/Ma-Jt/sky-vanguard) | [在线体验](https://ma-jt.github.io/sky-vanguard/) | [Sky-Vanguard.html](https://github.com/Ma-Jt/sky-vanguard/releases/latest/download/Sky-Vanguard.html) |
 | [雪线 · Snowline](https://github.com/Ma-Jt/snowline) | [在线体验](https://ma-jt.github.io/snowline/) | [Snowline.html](https://github.com/Ma-Jt/snowline/releases/latest/download/Snowline.html) |
 | [裂空 · MACHFALL](https://github.com/Ma-Jt/machfall) | [在线试玩](https://ma-jt.github.io/machfall/) | [Machfall.html](https://github.com/Ma-Jt/machfall/releases/latest/download/Machfall.html) |
-| [余摆 · SWING SHIFT](https://github.com/Ma-Jt/swing-shift) | [在线试玩](https://ma-jt.github.io/swing-shift/) | [Swing-Shift.html](https://github.com/Ma-Jt/swing-shift/releases/latest/download/Swing-Shift.html) |
+| [余摆 · SWING SHIFT](https://github.com/Ma-Jt/swing-shift) | [在线试玩 · 轻量版](https://ma-jt.github.io/swing-shift/) | [轻量版 HTML ↓](https://github.com/Ma-Jt/swing-shift/releases/latest/download/Swing-Shift-Lite.html) · [原版 HTML ↓](https://github.com/Ma-Jt/swing-shift/releases/latest/download/Swing-Shift.html) |
 
 ## 建筑与微景观
 
