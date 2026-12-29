@@ -27,11 +27,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（2.8 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（2.9 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 31 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 32 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 ## 漫游
 
@@ -43,9 +43,14 @@
 
 ## 游戏
 
+**[新作 · 雨线 7K43](https://ma-jt.github.io/rainline-7k43/)**　十二年后，停在路口的出租车又收到一张派单。带着十二秒雨影穿过广场，修好玩具车，再换个高度开回家。
+
+[![雨线的三种玩法 · 点击观看 42 秒游戏实录](https://raw.githubusercontent.com/Ma-Jt/rainline-7k43/v1.0.0/showcase/motion.webp)](https://ma-jt.github.io/rainline-7k43/film.html)
+
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
 | [潮骨 · TIDEGRAVE 六王版](https://github.com/Ma-Jt/tidegrave) | [实机与引导](https://github.com/Ma-Jt/tidegrave#guide) | [Mac · Apple 芯片 ↓](https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-macOS-Apple-Silicon.zip) · [Windows x64 ↓](https://github.com/Ma-Jt/tidegrave/releases/download/v1.4.0/Tidegrave-v1.4.0-Windows-x64.zip) |
+| [雨线 · RAINLINE 7K43](https://github.com/Ma-Jt/rainline-7k43) | [在线试玩](https://ma-jt.github.io/rainline-7k43/) · [实机短片](https://ma-jt.github.io/rainline-7k43/film.html) | [轻量版 HTML ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-Lite.html) · [Mac ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-v1.0.0-macOS-Apple-Silicon.zip) · [Windows ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-v1.0.0-Windows-x64.zip) |
 | [凌霄 · 云海试飞](https://github.com/Ma-Jt/frostwing) | [在线体验](https://ma-jt.github.io/frostwing/) | [Frostwing.html](https://github.com/Ma-Jt/frostwing/releases/latest/download/Frostwing.html) |
 | [星际突袭 · Star Raid](https://github.com/Ma-Jt/star-raid) | [在线体验](https://ma-jt.github.io/star-raid/) | [Star-Raid.html](https://github.com/Ma-Jt/star-raid/releases/latest/download/Star-Raid.html) |
 | [星穹防线](https://github.com/Ma-Jt/skyward-defense) | [在线体验](https://ma-jt.github.io/skyward-defense/) | [Skyward-Defense.html](https://github.com/Ma-Jt/skyward-defense/releases/latest/download/Skyward-Defense.html) |
