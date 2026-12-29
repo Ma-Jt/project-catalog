@@ -33,6 +33,8 @@
 
 在同一页浏览 32 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
+**站点仓库**　[个人主页 · Ma-Jt](https://github.com/Ma-Jt/Ma-Jt)　·　[项目目录 · project-catalog](https://github.com/Ma-Jt/project-catalog)　·　[查看全部仓库 ↗](https://github.com/Ma-Jt?tab=repositories)
+
 ## 漫游
 
 | 图文介绍 | 预览 | 单文件下载 |
