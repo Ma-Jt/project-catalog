@@ -27,18 +27,23 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（3.0 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（3.2 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 33 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 34 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 **站点仓库**　[个人主页 · Ma-Jt](https://github.com/Ma-Jt/Ma-Jt)　·　[项目目录 · project-catalog](https://github.com/Ma-Jt/project-catalog)　·　[查看全部仓库 ↗](https://github.com/Ma-Jt?tab=repositories)
 
 ## 漫游
 
+**[月海漫游 · SELENE 2186](https://ma-jt.github.io/project-catalog/#selene-2186)**　驾驶六轮巡月车沿月灯驶出望舒站。下车试试低重力跳跃，再切换到侦察机，从空中找找自己留下的车辙。
+
+[![月海漫游 · 从望舒站出发，点击在线试玩](https://raw.githubusercontent.com/Ma-Jt/selene-2186/v1.0.0/showcase/cover.png)](https://ma-jt.github.io/selene-2186/)
+
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
+| [月海漫游 · SELENE 2186](https://github.com/Ma-Jt/selene-2186) | [在线试玩](https://ma-jt.github.io/selene-2186/) | [Selene-2186.html](https://github.com/Ma-Jt/selene-2186/releases/latest/download/Selene-2186.html) |
 | [夕凪坂 · 自由漫游](https://github.com/Ma-Jt/yunagizaka) | [在线体验](https://ma-jt.github.io/yunagizaka/) | [Yunagizaka.html](https://github.com/Ma-Jt/yunagizaka/releases/latest/download/Yunagizaka.html) |
 | [洄湾 · 赛博夜城](https://github.com/Ma-Jt/lumenbay-cyberpunk) | [在线体验](https://ma-jt.github.io/lumenbay-cyberpunk/) | [LumenBay.html](https://github.com/Ma-Jt/lumenbay-cyberpunk/releases/latest/download/LumenBay.html) |
 | [霜弧 · 冰谷观测站](https://github.com/Ma-Jt/nivalis-ice-canyon) | [在线体验](https://ma-jt.github.io/nivalis-ice-canyon/) | [Nivalis.html](https://github.com/Ma-Jt/nivalis-ice-canyon/releases/latest/download/Nivalis.html) |
