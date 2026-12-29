@@ -31,7 +31,7 @@
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 34 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 35 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 **站点仓库**　[个人主页 · Ma-Jt](https://github.com/Ma-Jt/Ma-Jt)　·　[项目目录 · project-catalog](https://github.com/Ma-Jt/project-catalog)　·　[查看全部仓库 ↗](https://github.com/Ma-Jt?tab=repositories)
 
@@ -112,3 +112,9 @@
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
 | [黎曼猜想 · 素数的节奏](https://github.com/Ma-Jt/riemann-hypothesis) | [在线观看](https://ma-jt.github.io/riemann-hypothesis/) | [Riemann-Hypothesis.mp4](https://github.com/Ma-Jt/riemann-hypothesis/releases/latest/download/Riemann-Hypothesis.mp4) |
+
+## 科技短片
+
+| 图文介绍 | 观看与互动 | 1080p 下载 |
+| --- | --- | --- |
+| [风的笔迹 · OpenAI 与 Codex](https://github.com/Ma-Jt/written-in-wind) | [在线切换两版](https://ma-jt.github.io/written-in-wind/) · [亲手画风](https://ma-jt.github.io/written-in-wind/wind.html) | [中文旁白 ↓](https://github.com/Ma-Jt/written-in-wind/releases/latest/download/Written-in-Wind-Mandarin-1080p.mp4) · [无旁白原版 ↓](https://github.com/Ma-Jt/written-in-wind/releases/latest/download/Written-in-Wind-Original-1080p.mp4) |
