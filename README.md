@@ -27,11 +27,11 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（2.9 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（3.0 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 32 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 33 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 **站点仓库**　[个人主页 · Ma-Jt](https://github.com/Ma-Jt/Ma-Jt)　·　[项目目录 · project-catalog](https://github.com/Ma-Jt/project-catalog)　·　[查看全部仓库 ↗](https://github.com/Ma-Jt?tab=repositories)
 
@@ -64,8 +64,15 @@
 
 ## 建筑与微景观
 
+**[新作 · 渊港 07](https://ma-jt.github.io/project-catalog/#abyss-07)**　水下 3,860 米，夜班刚刚开始。跟着潜艇离泊，再到岩台边看两名潜水员扫描 V-09 阀组。
+
+[![渊港 07 · 潜艇出航、双人巡检与水下焊接，点击播放 32 秒实机短片](https://raw.githubusercontent.com/Ma-Jt/abyss-07/v1.0.0/showcase/motion.webp)](https://ma-jt.github.io/abyss-07/film.html)
+
+**[进入基地 ↗](https://ma-jt.github.io/abyss-07/)**　·　[观看 32 秒短片](https://ma-jt.github.io/abyss-07/film.html)　·　[查看图文介绍](https://github.com/Ma-Jt/abyss-07#readme)　·　[下载离线 HTML ↓](https://github.com/Ma-Jt/abyss-07/releases/latest/download/Abyss-07.html)
+
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
+| [渊港 07 · 深海建造基地](https://github.com/Ma-Jt/abyss-07) | [在线体验](https://ma-jt.github.io/abyss-07/) · [实机短片 ▶](https://ma-jt.github.io/abyss-07/film.html) | [Abyss-07.html](https://github.com/Ma-Jt/abyss-07/releases/latest/download/Abyss-07.html) |
 | [松溪山居](https://github.com/Ma-Jt/pinebrook-forest-cottage) | [在线体验](https://ma-jt.github.io/pinebrook-forest-cottage/) | [Pinebrook.html](https://github.com/Ma-Jt/pinebrook-forest-cottage/releases/latest/download/Pinebrook.html) |
 | [蕨湾小筑](https://github.com/Ma-Jt/fernbend-cottage) | [在线体验](https://ma-jt.github.io/fernbend-cottage/) | [Fernbend.html](https://github.com/Ma-Jt/fernbend-cottage/releases/latest/download/Fernbend.html) |
 | [栖庭 · 现代新中式别墅](https://github.com/Ma-Jt/qiting-villa) | [在线体验](https://ma-jt.github.io/qiting-villa/) | [Qiting.html](https://github.com/Ma-Jt/qiting-villa/releases/latest/download/Qiting.html) |
