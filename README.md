@@ -27,15 +27,24 @@
 
 **[在线浏览作品集](https://ma-jt.github.io/project-catalog/)**　·　**[下载作品目录 ↓](https://github.com/Ma-Jt/project-catalog/releases/latest/download/Project-Catalog.html)**　·　[查看 Releases](https://github.com/Ma-Jt/project-catalog/releases/latest)
 
-**Project-Catalog.html**（3.4 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
+**Project-Catalog.html**（3.5 MiB）　下载后用浏览器打开。图片和搜索可离线使用，在线体验和下载成品需要联网。
 
 [![目录首页与项目预览](showcase/catalog.jpg)](https://ma-jt.github.io/project-catalog/)
 
-在同一页浏览 36 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
+在同一页浏览 37 个公开项目，可按类别、名称和关键词筛选。每张卡片都能直达对应成品、图文介绍和版本记录。目录只包含公开项目信息，可单独转发下载的 HTML 文件。
 
 **站点仓库**　[个人主页 · Ma-Jt](https://github.com/Ma-Jt/Ma-Jt)　·　[项目目录 · project-catalog](https://github.com/Ma-Jt/project-catalog)　·　[查看全部仓库 ↗](https://github.com/Ma-Jt?tab=repositories)
 
 ## 漫游
+
+**[云港夜居 · Cloud Bay 4706](https://ma-jt.github.io/project-catalog/#cloud-bay-4706)**　同一间屋子，两种夜景。在窗前按 V 切换，看空港退入楼群。按 8 俯瞰高架，按 9 仰望云冠。
+
+[![云港夜居 · 走进 4706 室](https://raw.githubusercontent.com/Ma-Jt/cloud-bay-4706/v1.0.0/docs/cover.jpg)](https://ma-jt.github.io/cloud-bay-4706/)
+
+| [云冠版 · 仰望空间站](https://ma-jt.github.io/cloud-bay-4706/?version=crown&view=9) | [原版 · 空港与飞车](https://ma-jt.github.io/cloud-bay-4706/?version=original&view=2) |
+| :---: | :---: |
+| [![云冠版的环形空间站](https://raw.githubusercontent.com/Ma-Jt/cloud-bay-4706/v1.0.0/showcase/orbit.jpg)](https://ma-jt.github.io/cloud-bay-4706/?version=crown&view=9) | [![原版的悬空港口](https://raw.githubusercontent.com/Ma-Jt/cloud-bay-4706/v1.0.0/showcase/terminal.jpg)](https://ma-jt.github.io/cloud-bay-4706/?version=original&view=2) |
+| [在线漫游 ↗](https://ma-jt.github.io/cloud-bay-4706/?version=crown) · [HTML ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Crown.html) · [Blender ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Crown.blend) | [在线漫游 ↗](https://ma-jt.github.io/cloud-bay-4706/?version=original) · [HTML ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Original.html) · [Blender ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Original.blend) |
 
 **[月海漫游 · SELENE 2186](https://ma-jt.github.io/project-catalog/#selene-2186)**　驾驶六轮巡月车沿月灯驶出望舒站。下车试试低重力跳跃，再切换到侦察机，从空中找找自己留下的车辙。
 
@@ -43,6 +52,7 @@
 
 | 图文介绍 | 预览 | 单文件下载 |
 | --- | --- | --- |
+| [云港夜居 · Cloud Bay 4706](https://github.com/Ma-Jt/cloud-bay-4706) | [云冠版](https://ma-jt.github.io/cloud-bay-4706/?version=crown) · [原版](https://ma-jt.github.io/cloud-bay-4706/?version=original) | [云冠版 HTML ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Crown.html) · [原版 HTML ↓](https://github.com/Ma-Jt/cloud-bay-4706/releases/download/v1.0.0/Cloud-Bay-4706-Original.html) · [两份 Blender 工程](https://github.com/Ma-Jt/cloud-bay-4706/releases/latest) |
 | [月海漫游 · SELENE 2186](https://github.com/Ma-Jt/selene-2186) | [在线试玩](https://ma-jt.github.io/selene-2186/) | [Selene-2186.html](https://github.com/Ma-Jt/selene-2186/releases/latest/download/Selene-2186.html) |
 | [夕凪坂 · 自由漫游](https://github.com/Ma-Jt/yunagizaka) | [在线体验](https://ma-jt.github.io/yunagizaka/) | [Yunagizaka.html](https://github.com/Ma-Jt/yunagizaka/releases/latest/download/Yunagizaka.html) |
 | [洄湾 · 赛博夜城](https://github.com/Ma-Jt/lumenbay-cyberpunk) | [在线体验](https://ma-jt.github.io/lumenbay-cyberpunk/) | [LumenBay.html](https://github.com/Ma-Jt/lumenbay-cyberpunk/releases/latest/download/LumenBay.html) |
